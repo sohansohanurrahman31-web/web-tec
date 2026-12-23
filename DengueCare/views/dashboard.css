@@ -1,0 +1,195 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f6f8;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: teal;
+    color: white;
+    position: fixed;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-size: 21px;
+}
+
+.sidebar hr {
+    border: 1px solid lightgray;
+    margin: 20px 0;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    margin: 8px 0;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: #239f98;
+}
+
+/* Main */
+
+.main {
+    margin-left: 260px;
+    padding: 25px;
+}
+
+.topbar {
+    background-color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    text-align: right;
+    box-shadow: 0 2px 6px lightgray;
+}
+
+.topbar h3 {
+    margin: 5px;
+}
+
+/* Welcome */
+
+.welcome {
+    background-color: #c9f1df;
+    padding: 30px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.welcome h1 {
+    margin: 0;
+    color: #064e46;
+}
+
+.welcome p {
+    font-size: 18px;
+}
+
+/* Dashboard Cards */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.card {
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px lightgray;
+    min-height: 220px;
+}
+
+.card h2 {
+    margin-top: 10px;
+}
+
+.card p {
+    font-size: 16px;
+    color: #444;
+    min-height: 40px;
+}
+
+.card a {
+    display: inline-block;
+    padding: 12px 22px;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    margin-top: 8px;
+}
+
+.blue {
+    background-color: #d9ebff;
+}
+
+.blue a {
+    background-color: #0875c9;
+}
+
+.red {
+    background-color: #ffe0e3;
+}
+
+.red a {
+    background-color: #dc2626;
+}
+
+.green {
+    background-color: #d6f5e4;
+}
+
+.green a {
+    background-color: #07865e;
+}
+
+.purple {
+    background-color: #e9ddff;
+}
+
+.purple a {
+    background-color: #6846a5;
+}
+
+/* Notice */
+
+.notice {
+    background-color: #dceaf2;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+.notice h2 {
+    color: #075e59;
+}
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 25px;
+    color: gray;
+}
+
+/* Mobile */
+
+@media screen and (max-width: 750px) {
+
+    .sidebar {
+        width: 100%;
+        height: auto;
+        position: relative;
+    }
+
+    .main {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+}

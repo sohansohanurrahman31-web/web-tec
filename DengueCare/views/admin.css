@@ -1,0 +1,271 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: aliceblue;
+}
+
+/* Left Sidebar */
+
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    background-color: midnightblue;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin: 5px 0;
+    font-size: 27px;
+}
+
+.admin-title {
+    text-align: center;
+    color: lightblue;
+    font-size: 12px;
+    margin-bottom: 35px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 14px 12px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+    background-color: royalblue;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+.sidebar .logout {
+    color: white;
+    background-color: firebrick;
+}
+
+.sidebar .logout:hover {
+    background-color: darkred;
+}
+
+/* Right Side Content */
+
+.main-content {
+    margin-left: 260px;
+    padding: 35px;
+    min-height: 100vh;
+    background-color: aliceblue;
+}
+
+.main-content h1 {
+    color: midnightblue;
+    margin-top: 0;
+}
+
+.subtitle {
+    color: gray;
+    margin-bottom: 30px;
+}
+
+/* Dashboard Cards */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px lightsteelblue;
+    border-left: 5px solid royalblue;
+}
+
+.card h3 {
+    color: slategray;
+    font-size: 16px;
+}
+
+.card h1 {
+    color: royalblue;
+    font-size: 32px;
+}
+
+/* Table */
+
+.table-box {
+    width: 100%;
+    overflow-x: auto;
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 25px;
+    box-shadow: 0 3px 12px lightsteelblue;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th {
+    background-color: midnightblue;
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 13px;
+    border: 1px solid lightgray;
+    color: #333;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: aliceblue;
+}
+
+/* Search and Delete Forms */
+
+.search-form,
+.delete-form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 650px;
+    margin-top: 25px;
+    box-shadow: 0 3px 12px lightsteelblue;
+}
+
+.search-form input,
+.delete-form input {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0 18px;
+    border: 1px solid silver;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.delete-form label {
+    font-weight: bold;
+    color: midnightblue;
+}
+
+button {
+    background-color: royalblue;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background-color: midnightblue;
+}
+
+.delete-btn {
+    background-color: firebrick;
+}
+
+.delete-btn:hover {
+    background-color: darkred;
+}
+
+/* Admin Panel Cards */
+
+.admin-card {
+    background-color: white;
+    color: midnightblue;
+    text-decoration: none;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px lightsteelblue;
+    border-left: 5px solid royalblue;
+    transition: 0.3s;
+}
+
+.admin-card:hover {
+    transform: translateY(-4px);
+    background-color: lavender;
+}
+
+.admin-card h2 {
+    font-size: 19px;
+}
+
+.admin-card p {
+    color: gray;
+    font-size: 14px;
+}
+
+.message {
+    background-color: honeydew;
+    color: seagreen;
+    padding: 13px;
+    border-radius: 5px;
+    max-width: 650px;
+}
+
+/* Responsive */
+
+@media screen and (max-width: 750px) {
+
+    .sidebar {
+        width: 210px;
+    }
+
+    .main-content {
+        margin-left: 210px;
+        padding: 20px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+    .sidebar {
+        width: 160px;
+        padding: 15px 8px;
+    }
+
+    .sidebar h2 {
+        font-size: 20px;
+    }
+
+    .sidebar a {
+        font-size: 11px;
+        padding: 12px 7px;
+    }
+
+    .main-content {
+        margin-left: 160px;
+        padding: 15px;
+    }
+}

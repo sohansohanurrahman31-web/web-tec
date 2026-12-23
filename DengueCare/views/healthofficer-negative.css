@@ -1,0 +1,89 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: aliceblue;
+}
+
+.header {
+    background-color: midnightblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    margin: 5px;
+}
+
+.container {
+    width: 90%;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px lightgray;
+}
+
+h2 {
+    text-align: center;
+    color: seagreen;
+}
+
+.total {
+    color: seagreen;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.table-box {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 14px;
+    border: 1px solid lightgray;
+    text-align: center;
+}
+
+th {
+    background-color: seagreen;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: honeydew;
+}
+
+.back-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 20px;
+    background-color: royalblue;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.back-btn:hover {
+    background-color: midnightblue;
+}
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        width: 95%;
+        padding: 12px;
+    }
+
+}

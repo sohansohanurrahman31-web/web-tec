@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>City Gym Membership</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>City Gym Membership</h1>
+  </header>
+
+  <main>
+    <table class="fee-table">
+      <thead>
+        <tr><th>Item</th><th>Fee (Taka)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Monthly Plan</td><td>1500</td></tr>
+        <tr><td>Quarterly Plan</td><td>4000</td></tr>
+        <tr><td>Yearly Plan</td><td>14000</td></tr>
+        <tr><td>Family Add-on (each)</td><td>500</td></tr>
+      </tbody>
+    </table>
+
+    <form id="joinForm" onsubmit="return validateForm()" novalidate>
+      <fieldset>
+        <legend>Personal Details</legend>
+
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName">
+        <div class="error" id="nameError"></div>
+
+        <label for="age">Age</label>
+        <input type="number" id="age" name="age">
+        <div class="error" id="ageError"></div>
+
+        <label for="mobile">Mobile Number</label>
+        <input type="text" id="mobile" name="mobile">
+        <div class="error" id="mobileError"></div>
+
+        <label for="email">Email</label>
+        <input type="text" id="email" name="email">
+        <div class="error" id="emailError"></div>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password">
+        <div class="error" id="passwordError"></div>
+
+        <label for="confirmPassword">Confirm Password</label>
+        <input type="password" id="confirmPassword" name="confirmPassword">
+        <div class="error" id="confirmError"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Membership Plan</legend>
+
+        <label for="plan">Plan</label>
+        <select id="plan" name="plan">
+          <option value="">Select Plan</option>
+          <option value="Monthly">Monthly</option>
+          <option value="Quarterly">Quarterly</option>
+          <option value="Yearly">Yearly</option>
+        </select>
+        <div class="error" id="planError"></div>
+
+        <label for="startDate">Start Date</label>
+        <input type="date" id="startDate" name="startDate">
+        <div class="error" id="dateError"></div>
+
+        <span class="group-label">Workout Time</span>
+        <div class="radio-group">
+          <label class="radio-option" for="timeMorning">
+            <input type="radio" id="timeMorning" name="workoutTime" value="Morning"> Morning
+          </label>
+          <label class="radio-option" for="timeAfternoon">
+            <input type="radio" id="timeAfternoon" name="workoutTime" value="Afternoon"> Afternoon
+          </label>
+          <label class="radio-option" for="timeEvening">
+            <input type="radio" id="timeEvening" name="workoutTime" value="Evening"> Evening
+          </label>
+        </div>
+        <div class="error" id="timeError"></div>
+
+        <div class="trainer-row">
+          <div class="trainer-col">
+            <label for="mainTrainer">Main Trainer</label>
+            <select id="mainTrainer" name="mainTrainer">
+              <option value="">Select Trainer</option>
+              <option value="Rafi">Rafi</option>
+              <option value="Mitu">Mitu</option>
+              <option value="Sabbir">Sabbir</option>
+              <option value="Joya">Joya</option>
+            </select>
+            <div class="error" id="mainTrainerError"></div>
+          </div>
+          <div class="trainer-col">
+            <label for="backupTrainer">Backup Trainer</label>
+            <select id="backupTrainer" name="backupTrainer">
+              <option value="">Select Trainer</option>
+              <option value="Rafi">Rafi</option>
+              <option value="Mitu">Mitu</option>
+              <option value="Sabbir">Sabbir</option>
+              <option value="Joya">Joya</option>
+            </select>
+            <div class="error" id="backupTrainerError"></div>
+          </div>
+        </div>
+
+        <label for="addons">Family Add-ons</label>
+        <input type="number" id="addons" name="addons">
+        <div class="error" id="addonsError"></div>
+      </fieldset>
+
+      <div class="accept-row">
+        <input type="checkbox" id="accept" name="accept" onchange="toggleButton()">
+        <label for="accept">I am medically fit to exercise and I accept the gym rules.</label>
+      </div>
+
+      <button type="submit" id="joinBtn" disabled>Join Now</button>
+      <div class="final-message" id="finalMessage"></div>
+    </form>
+  </main>
+</body>
+</html>

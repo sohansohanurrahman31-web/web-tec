@@ -1,0 +1,125 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: lavender;
+}
+
+.header {
+    background-color: indigo;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+.header h1 {
+    margin: 5px;
+}
+
+.header p {
+    margin: 8px;
+}
+
+.container {
+    width: 750px;
+    max-width: 92%;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: snow;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px plum;
+}
+
+h2 {
+    text-align: center;
+    color: purple;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: indigo;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 17px;
+}
+
+td {
+    padding: 14px;
+    border: 1px solid thistle;
+    color: indigo;
+}
+
+td:first-child {
+    width: 40%;
+    font-weight: bold;
+    background-color: lavender;
+}
+
+td:last-child {
+    background-color: snow;
+}
+
+.back {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: purple;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer {
+    background-color: indigo;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media screen and (max-width: 500px) {
+
+    .container {
+        padding: 15px;
+    }
+
+    td {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    th {
+        font-size: 15px;
+    }
+
+}
+.officer-message {
+    background-color: aliceblue;
+    border: 2px solid royalblue;
+    border-left: 6px solid royalblue;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 25px;
+    text-align: left;
+}
+
+.officer-message h2 {
+    color: midnightblue;
+    margin-top: 0;
+    text-align: center;
+}
+
+.officer-message p {
+    color: black;
+    font-size: 16px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}

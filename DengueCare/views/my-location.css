@@ -1,0 +1,143 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: lavender;
+}
+
+.header {
+    background-color: indigo;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+.header h1 {
+    margin: 5px;
+}
+
+.header p {
+    margin: 8px;
+}
+
+.container {
+    width: 650px;
+    max-width: 92%;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: snow;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px plum;
+}
+
+h2 {
+    text-align: center;
+    color: purple;
+    margin: 25px 0;
+}
+
+.details {
+    background-color: lavender;
+    padding: 15px 20px;
+    border-radius: 8px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 14px 5px;
+    border-bottom: 1px solid thistle;
+    color: indigo;
+}
+
+.detail-row:last-child {
+    border-bottom: none;
+}
+
+.detail-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+form label {
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 7px;
+    color: indigo;
+    font-weight: bold;
+}
+
+form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid thistle;
+    border-radius: 5px;
+    font-size: 15px;
+    outline: none;
+}
+
+form input:focus {
+    border-color: mediumorchid;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: indigo;
+}
+
+.message {
+    padding: 12px;
+    background-color: honeydew;
+    color: darkgreen;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.back {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    color: purple;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer {
+    background-color: indigo;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+@media screen and (max-width: 500px) {
+
+    .container {
+        padding: 20px;
+    }
+
+    .detail-row {
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .detail-row strong {
+        text-align: left;
+    }
+
+}

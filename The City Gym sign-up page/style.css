@@ -1,0 +1,149 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: WhiteSmoke;
+  color: MidnightBlue;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background-color: MidnightBlue;
+  color: White;
+  padding: 16px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+main {
+  padding: 24px 16px;
+}
+
+.fee-table {
+  border-collapse: collapse;
+  margin: 0 auto 28px;
+  background-color: White;
+}
+
+.fee-table th,
+.fee-table td {
+  border: 1px solid Gray;
+  padding: 10px 22px;
+  text-align: left;
+}
+
+.fee-table th {
+  background-color: Chocolate;
+  color: White;
+}
+
+form {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 24px;
+  background-color: White;
+  border: 1px solid LightGray;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px Gray;
+}
+
+fieldset {
+  border: 2px solid Chocolate;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  padding: 12px 16px;
+}
+
+legend {
+  font-weight: bold;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 4px;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="password"],
+input[type="date"],
+select {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 9px 10px;
+  border: 1px solid Gray;
+  border-radius: 4px;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="password"]:focus,
+input[type="date"]:focus,
+select:focus {
+  outline: none;
+  border-color: Chocolate;
+}
+
+.radio-option {
+  display: inline-block;
+}
+
+.trainer-row {
+  display: flex;
+  gap: 16px;
+}
+
+.trainer-col {
+  flex: 1;
+  min-width: 0;
+}
+
+button {
+  background-color: MidnightBlue;
+  color: White;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover:enabled {
+  background-color: Chocolate;
+}
+
+button:disabled {
+  background-color: Gray;
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  color: Red;
+  font-size: 0.82rem;
+}
+
+.final-message {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border: 2px solid ForestGreen;
+  border-radius: 6px;
+  background-color: HoneyDew;
+  color: DarkGreen;
+}
+
+.final-message:empty {
+  display: none;
+}

@@ -1,0 +1,145 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: aliceblue;
+}
+
+.header {
+    background-color: midnightblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    margin: 5px;
+}
+
+.header p {
+    margin: 8px;
+}
+
+.container {
+    width: 95%;
+    max-width: 1250px;
+    margin: 35px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px lightgray;
+}
+
+.container h2 {
+    text-align: center;
+    color: midnightblue;
+    margin-bottom: 25px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+th {
+    background-color: royalblue;
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid lightgray;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: aliceblue;
+}
+
+textarea {
+    width: 220px;
+    height: 85px;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+button {
+    display: block;
+    width: 220px;
+    margin: 8px auto 0;
+    padding: 10px;
+    background-color: seagreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
+
+.success {
+    background-color: honeydew;
+    color: darkgreen;
+    border: 1px solid seagreen;
+    padding: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.error {
+    background-color: mistyrose;
+    color: darkred;
+    border: 1px solid crimson;
+    padding: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 20px;
+    background-color: midnightblue;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.back:hover {
+    background-color: royalblue;
+}
+
+.footer {
+    background-color: midnightblue;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 12px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+}
